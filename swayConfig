@@ -4,6 +4,8 @@
 #
 # Read `man 5 sway` for a complete reference.
 
+exec /usr/bin/lxpolkit
+
 ### Variables
 #
 # Logo key. Use Mod1 for Alt.
@@ -24,6 +26,7 @@ set $term alacritty
 output * bg /usr/share/backgrounds/sway/Sway_Wallpaper_Blue_1920x1080.png fill
 
 
+
 ### MY CONFIG
 
 # Swap Left Alt (Mod1) and Left Ctrl (Control)
@@ -31,6 +34,7 @@ input "type:keyboard" {
     xkb_options "ctrl:swap_lalt_lctl"
 }
 
+font pango:Terminus 18px
 set $menu fuzzel
 #bindsym Print exec grim
 #bindsym Print exec gnome-screenshot
@@ -38,6 +42,9 @@ bindsym Print exec grim -g "$(slurp)" -t png - | wl-copy -t image/png
 
 bindsym $mod+Tab workspace back_and_forth
 
+output "Dell Inc. DELL P2419HC H6CJJQ2" pos 0 0 
+
+output "BOE 0x0BC9 Unknown" pos 1920 0 res 1920x1200
 
 # Example configuration:
 #
