@@ -34,3 +34,10 @@ swaymsg -t get_outputs
 output "Dell Inc. DELL P2419HC H6CJJQ2" pos 0 0 scale 0.75
 
 output "BOE 0x0BC9 Unknown" pos 1920 0 res 1920x1200
+
+
+
+nano /sys/power/mem_sleep
+```
+[deep]
+```

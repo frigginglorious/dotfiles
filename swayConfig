@@ -46,6 +46,7 @@ output "Dell Inc. DELL P2419HC H6CJJQ2" pos 0 0
 
 output "BOE 0x0BC9 Unknown" pos 1920 0 res 1920x1200
 
+output "Hewlett Packard HP E232 CN46410M06" pos 0 0
 # Example configuration:
 #
 #   output HDMI-A-1 resolution 1920x1080 position 1920,0
